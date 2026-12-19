@@ -1,0 +1,23 @@
+
+---
+
+### 📄 `requirements.txt`
+
+```txt
+# Core web framework
+fastapi
+uvicorn
+
+# Colab-friendly async runner
+nest-asyncio
+
+# HTTP client (used in integration tests)
+requests
+
+# Validation & contract modeling
+pydantic>=2.0
+
+# LLM runtime
+transformers
+torch
+accelerate 
