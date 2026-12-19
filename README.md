@@ -17,20 +17,15 @@ and how a **three-layer defense** (Encoding → Validation → LLM-as-a-Judge) m
 ---
 
 ## 🏗️ Architecture
-LLM02_Project/
-├── main.py # FastAPI entry point
-├── vuln_endpoint.py # Endpoint with 3-layer defense
-├── llm_connector.py # TinyLlama loader + generation wrapper
-├── security/
-│ ├── init.py
-│ ├── sanitizer.py # Layer 1: HTML Output Encoding
-│ ├── validation.py # Layer 2: Strict Validation (Pydantic, Fail-Closed)
-│ └── judge.py # Layer 3: LLM-as-a-Judge Guardrail
-├── llm02_theory_summary.html # Theory reference (open in browser)
-├── requirements.txt
-└── README.md
 
-text
+- `main.py` — FastAPI entry point
+- `vuln_endpoint.py` — Endpoint with 3-layer defense
+- `llm_connector.py` — TinyLlama loader + generation wrapper
+- `security/sanitizer.py` — Layer 1: HTML Output Encoding
+- `security/validation.py` — Layer 2: Strict Validation (Pydantic, Fail-Closed)
+- `security/judge.py` — Layer 3: LLM-as-a-Judge Guardrail
+- `docs/llm02_theory_summary.html` — Theory reference
+- `docs/llm02_theory_summary_en.html` — Theory reference (English)
 
 - **Notebook (`LLM02_Lab.ipynb`)** is the interactive runner; it writes the modular
   `.py` files into Google Drive (`%%writefile`) so the project survives Colab restarts.
