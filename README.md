@@ -107,7 +107,7 @@ Encoding is the final transformation before rendering.
 # 2) Run cells in order: llm_connector → validation → judge → sanitizer → endpoint → main
 # 3) Run the test cells
 First run downloads TinyLlama weights (~2 GB). Subsequent runs reuse the cache.
-
+```
 📌 Theory Reference
 Open llm02_theory_summary.html in a browser for a one-page summary of:
 definition, sinks, attack vectors, defense patterns, and limitations.
